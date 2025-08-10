@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Competition Form</title>
+</head>
+
+<body>
+
+    <h2>Competition Registration</h2>
+
+    <form action="/register.php" method="post"> 
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" required><br><br>
+
+        <label for="gender">Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label><br><br>
+
+        <label for="experience">Experience Level:</label><br>
+        <select id="experience" name="experience">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select><br><br>
+
+        <label for="location">Location:</label><br>
+        <input type="text" id="location" name="location" required><br><br>
+
+        <label for="bio">Short Bio:</label><br>
+        <textarea id="bio" name="bio" rows="4" cols="50" required></textarea><br><br>
+
+        <label for="skills">Skills:</label><br>
+        <input type="text" id="skills" name="skills" required><br><br>
+
+        <label for="portfolio">Portfolio URL:</label><br>
+        <input type="url" id="portfolio" name="portfolio"><br><br>
+
+        <label for="socials">Social Media Links:</label><br>
+        <input type="text" id="socials" name="socials"><br><br>
+
+        <label for="competition">Select Competition:</label><br>
+        <select id="competition" name="competition">
+            <option value="coding">Coding Challenge</option>
+            <option value="design">Design Contest</option>
+            <option value="writing">Writing Competition</option>
+        </select><br><br>
+
+        <input type="submit" value="Register">
+</body>
+
+</html>
